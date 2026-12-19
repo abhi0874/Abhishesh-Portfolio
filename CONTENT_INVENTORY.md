@@ -7,7 +7,7 @@ A little curiosity. A world of possibilities. ENTER PORTFOLIO ↗ Enter to play 
 ## home
 
 Abhishesh Ramadas Shet 
-SOFTWARE DEVELOPER · AI SYSTEMS · ANDROID BENGALURU, INDIA  [URL: #intro] SCROLL TO EXPLORE ↓ Ⅱ 
+AI ENGINEER · AI SYSTEMS · ANDROID BENGALURU, INDIA  [URL: #intro] SCROLL TO EXPLORE ↓ Ⅱ
 
 ## intro
  [URL: https://github.com/abhi0874] GITHUB ↗  [URL: https://linkedin.com/in/abhishesh-ramadas-shet] LINKEDIN ↗ 
@@ -17,7 +17,7 @@ Abhishesh Ramadas Shet . AI Builder Full Stack Developer Android Developer  [URL
 ## about
 01 / THE PERSON BEHIND THE CODE ABOUT Abhishesh  [URL: https://github.com/abhi0874] GitHub ↗  [URL: https://linkedin.com/in/abhishesh-ramadas-shet] LinkedIn ↗ 
 WHO I AM AI ENGINEER · AI BUILDER · PROBLEM SOLVER
-I’m an AI Engineer and AI & Machine Learning graduate who loves turning complex problems into useful experiences.
+I’m an AI Engineer and an Artificial Intelligence and Machine Learning graduate who loves turning complex problems into useful experiences.
 I build across the stack, from web and mobile applications to AI-powered tools, with a focus on thoughtful design and reliable engineering. 
 My projects explore how software can help people find answers, navigate spaces, and connect with local makers. 
 I use AI tools like ChatGPT, Gemini and Claude to build faster and explore ideas, and I test and check everything before it ships. Every project is a chance to learn something new, and to build something that matters. 09 PROJECTS 8.73 B.E. CGPA / 10 2026 AI & ML GRADUATE ∞ CURIOSITY TO BUILD 
