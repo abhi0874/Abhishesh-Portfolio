@@ -4,7 +4,7 @@ Last updated: 6 November 2026. This document summarizes the prior build conversa
 
 ## Owner and goal
 
-Abhishesh Ramadas Shet, Bengaluru, India. Build and maintain a cinematic personal software developer / AI portfolio inspired by https://vaibhav-create.vercel.app and https://github.com/VaibhavKhushalani/cinematic-portfolio, with its own content and design rather than an exact copy. Name pronunciation for generated speech: **uh-bhee-shesh**.
+Abhishesh Ramadas Shet, Bengaluru, India. Build and maintain a cinematic personal AI Engineer portfolio inspired by https://vaibhav-create.vercel.app and https://github.com/VaibhavKhushalani/cinematic-portfolio, with its own content and design rather than an exact copy. Name pronunciation for generated speech: **uh-bhee-shesh**.
 
 ## Locations and services
 
@@ -64,7 +64,7 @@ ResolveFlow links: https://github.com/abhi0874/resolveflow-ai and https://resolv
 
 A GitHub lookup also found `DocRAG` and https://docrag-orpin.vercel.app, while the portfolio's older RAG card still uses its existing RAG-Agent URL. This was outside the ResolveFlow change: verify with the owner before treating them as the same project.
 
-Experience: MindMatrix.io, Software Developer Intern, February–May 2026, remote. Owner supplied four bullets covering Kotlin/Jetpack Compose; Android Studio, Google Cloud Labs and Google AI Studio; UI/UX through debugging; Firebase/testing/Android workflows. Preserve the supplied wording in HTML.
+Experience: MindMatrix.io, AI Engineer Intern, February–May 2026, remote. Owner supplied four bullets covering Kotlin/Jetpack Compose; Android Studio, Google Cloud Labs and Google AI Studio; UI/UX through debugging; Firebase/testing/Android workflows. Preserve the supplied wording in HTML.
 
 Who I Am: four owner-approved bullet points covering software/AI & ML background, full-stack web/mobile/AI tools, answers/navigation/local-maker projects, and using ChatGPT/Gemini/Claude while testing before shipping. See inventory for exact wording.
 
@@ -98,12 +98,12 @@ Education and certifications are separate sections. Certification sources includ
 
 ## Current résumé
 
-Owner source: `/Users/abhisheshramadasshet/Downloads/Abhishesh_Portfolio_Resume.pdf`.
+Original source before the internship title update: `/Users/abhisheshramadasshet/Downloads/Abhishesh_Portfolio_Resume.pdf`.
 Deployed as `dist/resume.pdf`. SHA256:
-`403b48dc5456ce33f7fbbf76beaa9f29f5cb56b59d10e516f7e13bc39789e603`.
-Download href: `resume.pdf?v=403b48dc5456`; display download filename: `Abhishesh-Ramadas-Shet-Resume.pdf`.
+`3b63c0af0adb90b7dd78e75e8dd34895cae1ca1d893256443a20c76d2f3caf94`.
+Download href: `resume.pdf?v=3b63c0af0adb`; display download filename: `Abhishesh-Ramadas-Shet-Resume.pdf`.
 
-On 18 October, exact bytes were verified against source, local copy, GitHub contents API, and Vercel download. Earlier Intern_HPE.pdf and Software_Engineer_Intern_Stripe.pdf are superseded. Future replacement requests mean update the portfolio copy locally, GitHub and Vercel; don't alter unrelated personal PDFs. Hash-version the link to avoid stale browser downloads.
+The portfolio PDF now uses AI Engineer Intern for MindMatrix.io. The original download and the previous GitHub copy predate this change. Earlier Intern_HPE.pdf and Software_Engineer_Intern_Stripe.pdf are superseded. Future replacement requests mean update the portfolio copy locally, GitHub and Vercel; don't alter unrelated personal PDFs. Hash-version the link to avoid stale browser downloads.
 
 ## Release workflow
 

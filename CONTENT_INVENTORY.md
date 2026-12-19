@@ -1,7 +1,7 @@
 # Portfolio content and link inventory
 
 Snapshot: 6 November 2026. Generated from dist/index.html. The HTML is authoritative. Includes supplied certification URLs and current project descriptions.
-Abhishesh Ramadas Shet — Software Developer  [URL: #about] Skip to content ABHISHESH RAMADAS SHET 
+Abhishesh Ramadas Shet — AI Engineer  [URL: #about] Skip to content ABHISHESH RAMADAS SHET
 A little curiosity. A world of possibilities. ENTER PORTFOLIO ↗ Enter to play the welcome video with sound  [URL: #home] AS ✳ INDIA TIME — Menu ☰  [URL: #home] Home  [URL: #intro] About  [URL: #work] My Projects  [URL: #experience] Experience  [URL: #education] Education  [URL: #certifications] Certifications  [URL: #contact] Contact 
 
 ## home
@@ -11,13 +11,13 @@ SOFTWARE DEVELOPER · AI SYSTEMS · ANDROID BENGALURU, INDIA  [URL: #intro] SCRO
 
 ## intro
  [URL: https://github.com/abhi0874] GITHUB ↗  [URL: https://linkedin.com/in/abhishesh-ramadas-shet] LINKEDIN ↗ 
-Hi, I’m Software Developer 
+Hi, I’m an AI Engineer
 Abhishesh Ramadas Shet . AI Builder Full Stack Developer Android Developer  [URL: #work] View Projects ↗ 10 Projects 8.73 Engineering CGPA AI + Software Built with curiosity hello_world.py # Ideas become something real. class Developer : name = "Abhishesh" focus = [ "Artificial Intelligence" , "Thoughtful Software" ] def build (self): return ideas.into_reality() ▍ PYTHON ● READY TO BUILD ✳ Curiosity is the starting point. Based in Bengaluru Building across AI, web & mobile 
 
 ## about
 01 / THE PERSON BEHIND THE CODE ABOUT Abhishesh  [URL: https://github.com/abhi0874] GitHub ↗  [URL: https://linkedin.com/in/abhishesh-ramadas-shet] LinkedIn ↗ 
-WHO I AM SOFTWARE DEVELOPER · AI BUILDER · PROBLEM SOLVER 
-I’m a software developer and AI & Machine Learning graduate who loves turning complex problems into useful experiences. 
+WHO I AM AI ENGINEER · AI BUILDER · PROBLEM SOLVER
+I’m an AI Engineer and AI & Machine Learning graduate who loves turning complex problems into useful experiences.
 I build across the stack, from web and mobile applications to AI-powered tools, with a focus on thoughtful design and reliable engineering. 
 My projects explore how software can help people find answers, navigate spaces, and connect with local makers. 
 I use AI tools like ChatGPT, Gemini and Claude to build faster and explore ideas, and I test and check everything before it ships. Every project is a chance to learn something new, and to build something that matters. 09 PROJECTS 8.73 B.E. CGPA / 10 2026 AI & ML GRADUATE ∞ CURIOSITY TO BUILD 
@@ -84,7 +84,7 @@ A lightweight task manager built with Flask that uses a Google Sheet as its live
 03 / EXPERIENCE LEARNING THROUGH BUILDING 
 WORK EXPERIENCE. FEB 2026 — MAY 2026 · REMOTE 
 MindMatrix.io 
-Software Developer Intern 
+AI Engineer Intern
 Built Android applications using Kotlin and Jetpack Compose. 
 Worked hands-on with Android Studio, Google Cloud Labs and Google AI Studio to explore Generative AI capabilities in application development. 
 Took features through UI/UX design, prototyping and development, followed by debugging and iterative enhancements. 
@@ -264,4 +264,4 @@ Data Analytics Capstone: Complete a Case Study  [URL: https://coursera.org/share
 ## contact
 07 / WHAT’S NEXT? BENGALURU · INDIA 
 HAVE AN INTERESTING PROBLEM TO SOLVE? 
-Let’s build something  [URL: mailto:abhishesh.shet@gmail.com] ↗  [URL: mailto:abhishesh.shet@gmail.com] abhishesh.shet@gmail.com  [URL: https://github.com/abhi0874] GitHub  [URL: https://linkedin.com/in/abhishesh-ramadas-shet] LinkedIn  [URL: resume.pdf?v=403b48dc5456] Download resume ABHISHESH RAMADAS SHET © 2026 ABHISHESH RAMADAS SHET. All rights reserved. BUILT WITH CURIOSITY. MADE TO EVOLVE.  [URL: #home] BACK TO TOP ↑ 
+Let’s build something  [URL: mailto:abhishesh.shet@gmail.com] ↗  [URL: mailto:abhishesh.shet@gmail.com] abhishesh.shet@gmail.com  [URL: https://github.com/abhi0874] GitHub  [URL: https://linkedin.com/in/abhishesh-ramadas-shet] LinkedIn  [URL: resume.pdf?v=3b63c0af0adb] Download resume ABHISHESH RAMADAS SHET © 2026 ABHISHESH RAMADAS SHET. All rights reserved. BUILT WITH CURIOSITY. MADE TO EVOLVE.  [URL: #home] BACK TO TOP ↑
