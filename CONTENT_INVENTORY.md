@@ -264,4 +264,4 @@ Data Analytics Capstone: Complete a Case Study  [URL: https://coursera.org/share
 ## contact
 07 / WHAT’S NEXT? BENGALURU · INDIA 
 HAVE AN INTERESTING PROBLEM TO SOLVE? 
-Let’s build something  [URL: mailto:abhishesh.shet@gmail.com] ↗  [URL: mailto:abhishesh.shet@gmail.com] abhishesh.shet@gmail.com  [URL: https://github.com/abhi0874] GitHub  [URL: https://linkedin.com/in/abhishesh-ramadas-shet] LinkedIn  [URL: resume.pdf?v=3b63c0af0adb] Download resume ABHISHESH RAMADAS SHET © 2026 ABHISHESH RAMADAS SHET. All rights reserved. BUILT WITH CURIOSITY. MADE TO EVOLVE.  [URL: #home] BACK TO TOP ↑
+Let’s build something  [URL: mailto:abhishesh.shet@gmail.com] ↗  [URL: mailto:abhishesh.shet@gmail.com] abhishesh.shet@gmail.com  [URL: https://github.com/abhi0874] GitHub  [URL: https://linkedin.com/in/abhishesh-ramadas-shet] LinkedIn  [URL: resume.pdf?v=b6068680a126] Download resume ABHISHESH RAMADAS SHET © 2026 ABHISHESH RAMADAS SHET. All rights reserved. BUILT WITH CURIOSITY. MADE TO EVOLVE.  [URL: #home] BACK TO TOP ↑

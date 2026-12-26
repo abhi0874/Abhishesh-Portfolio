@@ -98,12 +98,10 @@ Education and certifications are separate sections. Certification sources includ
 
 ## Current résumé
 
-Original source before the internship title update: `/Users/abhisheshramadasshet/Downloads/Abhishesh_Portfolio_Resume.pdf`.
-Deployed as `dist/resume.pdf`. SHA256:
-`3b63c0af0adb90b7dd78e75e8dd34895cae1ca1d893256443a20c76d2f3caf94`.
-Download href: `resume.pdf?v=3b63c0af0adb`; display download filename: `Abhishesh-Ramadas-Shet-Resume.pdf`.
+The owner supplied `Abhishesh_AI_Engineer_Resume.pdf`. The portfolio serves an identical copy at `dist/resume.pdf` with SHA256 `b6068680a12619e74fc2a7840313519792b9881ab81cf10a37f720a471e34cf5`.
+The download link is `resume.pdf?v=b6068680a126` and saves as `Abhishesh-Ramadas-Shet-Resume.pdf`.
 
-The portfolio PDF now uses AI Engineer Intern for MindMatrix.io. The original download and the previous GitHub copy predate this change. Earlier Intern_HPE.pdf and Software_Engineer_Intern_Stripe.pdf are superseded. Future replacement requests mean update the portfolio copy locally, GitHub and Vercel; don't alter unrelated personal PDFs. Hash-version the link to avoid stale browser downloads.
+For replacements, update the local portfolio, GitHub and Vercel. Use the first 12 SHA256 characters in the link to avoid stale downloads.
 
 ## Release workflow
 
